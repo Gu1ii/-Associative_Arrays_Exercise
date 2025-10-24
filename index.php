@@ -12,9 +12,6 @@
 
 <?php
 
-// "Do Androids Dream of Electric Sheep" was released in 1968.
-// "Project Hail Mary" was released in 2021.
-
 $books = [
 	[
 		'name' => 'Do Androids Dream of Electric Sheep',
